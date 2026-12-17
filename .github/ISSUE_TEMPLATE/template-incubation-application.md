@@ -13,7 +13,7 @@ labels:
 [ ] I have reviewed the TOC's [moving level readiness triage guide](https://github.com/cncf/toc/blob/main/operations/dd-toc-guide.md#initial-triageevaluation-prior-to-assignment), ensured the criteria for my project are met before opening this issue, and understand that unmet criteria will result in the project's application being closed.
 
 # $PROJECT Incubation Application
-v1.6
+v1.7
 This template provides the project with a framework to inform the TOC of their conformance to the Incubation Level Criteria. 
 
 Project Repo(s): $URL
@@ -30,8 +30,20 @@ Project points of contacts: $NAME, $EMAIL
 
 ### Application Level Assertion
 
-- [ ] This project is currently Sandbox, accepted on YYYYMMDD, and applying to Incubation.
-- [ ] This project is applying to join the CNCF at the Incubation level.
+- [ ] This project is currently Sandbox, accepted on YYYYMMDD, with CNCF onboarding completed on YYYY-MM-DD.
+- [ ] This project is applying to move from Sandbox to Incubation.
+
+CNCF Sandbox is the required entry point for onboarding into the CNCF. There is no direct-to-Incubation onboarding path. There is no fixed minimum dwell time for Sandbox-to-Incubation when the project meets the Incubation requirements. The TOC still applies judgment, holds public comment, and votes on the movement.
+
+### Continual lifecycle evidence
+
+The TOC maintains a public lifecycle record for each CNCF project at `projects/<project-folder>/lifecycle/lifecycle-record.md` under the [Continual Project Lifecycle Framework](https://github.com/cncf/toc/blob/main/operations/continual-project-lifecycle.md). `cncf/toc` is the source of truth for lifecycle artifacts; the project's `.project` repository links back to them. The application remains the project's assertion of conformance to the criteria. Link to current public evidence rather than duplicating content; the TOC may reuse maintained public evidence during triage.
+
+- [ ] The evidence provided in this application is current as of the application date.
+- [ ] Material changes since the public lifecycle record was last updated are described below. If this is the initial record, write "Initial record."
+- [ ] If the project received proactive next-level readiness guidance, summarize the current state and link any public guidance issue. If not received, write "None."
+
+_Material changes or readiness guidance:_
 
 ### Adoption Assertion
 
@@ -39,6 +51,8 @@ _The project has been adopted by the following organizations in a testing and in
 * 
 
 **Adopter Interviews:** Submit 5-7 adopters via the [Adopter Interview Questionnaire](https://docs.google.com/forms/d/1n1oLC6IKj5-7S_xeEjIdEjbtS9SWniuAo7IIOyLFuK8/edit) prior to DD assignment. See the [definition of an adopter](https://github.com/cncf/toc/blob/main/FAQ.md#what-is-the-definition-of-an-adopter) for guidance on who qualifies.
+
+**Existing adopter evidence:** List current adopter interviews, CNCF case studies, or TAB Reference Architectures that may be reused. Existing evidence may reduce duplicate interviews, but the TOC may still request an update or additional perspectives to cover the requested level and use case.
 
 ## Application Process Principles
 
@@ -49,18 +63,19 @@ _The project has been adopted by the following organizations in a testing and in
 
 <!-- (Project assertion goes here) --> 
 
-### Required
-
-
-- [ ] **Complete a [General Technical Review (GTR)](https://github.com/cncf/toc/blob/main/operations/project-reviews/general-technical-questions.md).**
+- [ ] **Optional: provide a current [General Technical Review (GTR)](https://github.com/cncf/toc/blob/main/operations/project-reviews/general-technical-questions.md).**
   - This was most recently revised on DD-MMM-YYYY and can be discovered at $LINK.
+  - A GTR is a support artifact. It is not required to apply, and its absence is not an application blocker.
 
 <!-- (Project assertion goes here) --> 
 
-- [ ] **Complete a [Governance Review](https://github.com/cncf/toc/blob/main/operations/project-reviews/governance-review-template.md).**
+- [ ] **Optional: provide a current [Governance Review](https://github.com/cncf/toc/blob/main/operations/project-reviews/governance-review-template.md).**
   - This was most recently revised on DD-MMM-YYYY and can be discovered at $LINK.
+  - A Governance Review is a support artifact. It is not required to apply, and its absence is not an application blocker.
 
 <!-- (Project assertion goes here) -->
+
+### Required
 
 - [ ] **All project metadata and resources are [vendor-neutral](https://contribute.cncf.io/maintainers/community/vendor-neutrality/).**
 
@@ -249,7 +264,7 @@ Note: this section may be augmented by a joint-assessment performed by TAG Secur
 
 <!-- (Project assertion goes here) --> 
 
-- [ ] **Document [Security Self-Assessment](https://tag-security.cncf.io/community/assessments/guide/self-assessment/).**
+- [ ] **Document [Security Self-Assessment](https://security-assessments.openssf.org/self-assessment/getting-started-self-assessment/).**
 
 <!-- (Project assertion goes here) --> 
 
